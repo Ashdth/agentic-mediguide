@@ -1,14 +1,13 @@
-# Environment variables
+# Environment Variables
 .env
 
-# Python virtual environment
+# Python Virtual Environment
 venv/
 .venv/
 
-# Python cache
+# Python Cache
 __pycache__/
 *.py[cod]
-*.pyo
 
 # macOS
 .DS_Store
@@ -19,14 +18,14 @@ __pycache__/
 # JetBrains
 .idea/
 
-# Logs
-*.log
-
 # Uploads
 uploads/
 
-# Pytest
-.pytest_cache/
+# Logs
+*.log
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Pytest
+.pytest_cache/
